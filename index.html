@@ -82,7 +82,7 @@ body:has(#viewer[open]){overflow:hidden}
 
 .zoom:hover img{transform:scale(1.055)}
 .btn:hover,.social a:hover,.contact-section .card:hover,#up:hover{transform:translateY(-4px);box-shadow:0 10px 26px #0003}
-.circularimage:hover{transform:scale(1.035);box-shadow:0 6px 38px #50e9d34a}
+.portrait-core{display:inline-block;vertical-align:middle;position:relative;isolation:isolate} .portrait-core img{display:block} .portrait-core:before,.portrait-core:after{content:'';position:absolute;border-radius:50%;pointer-events:none;z-index:-1} .portrait-core:before{inset:-12px;background:repeating-conic-gradient(from 12deg,#c3fff8 0deg 3deg,#42ebd4 3deg 37deg,transparent 37deg 46deg,#4ebebd88 46deg 71deg,transparent 71deg 90deg);mask:radial-gradient(closest-side,transparent calc(100% - 5px),black calc(100% - 4px),black calc(100% - 1px),transparent);animation:portraitOrbit 22s linear infinite} .portrait-core:after{inset:-23px;background:repeating-conic-gradient(#91fff0bb 0deg 1deg,transparent 1deg 5deg),repeating-conic-gradient(from 20deg,#9effef 0deg 2deg,transparent 2deg 60deg);mask:radial-gradient(closest-side,transparent calc(100% - 8px),black calc(100% - 7px),black calc(100% - 3px),transparent calc(100% - 2px),#0007 calc(100% - 1px));animation:portraitOrbit 42s linear infinite reverse} .portrait-core img{animation:portraitPulse 4s ease-in-out infinite;transition:filter .4s} .portrait-core:hover img{filter:drop-shadow(0 0 10px #64ffdf99)} @keyframes portraitOrbit{to{transform:rotate(1turn)}} @keyframes portraitPulse{50%{box-shadow:0 0 0 2px #b0fff3,0 0 32px #40ffe68c,0 0 64px #3afbe548}} @media(prefers-reduced-motion:reduce){.portrait-core:before,.portrait-core:after,.portrait-core img{animation:none}} 
 }}
 @media(max-width:560px){#viewer footer{flex-wrap:wrap;justify-content:center}#viewer span{flex-basis:100%;text-align:center}#viewer img{height:56vh}#up{right:12px;bottom:14px}}
 </style>
@@ -125,7 +125,7 @@ body:has(#viewer[open]){overflow:hidden}
       <div class="container d-flex h-100 align-items-center">
         <div class="mx-auto text-center">
           <br></br>
-          <img class="circularimage" src="public/img/headshot.jpg" alt="nithinchandranheadshot.jpg" height="200">
+          <span class="portrait-core"><img class="circularimage" src="public/img/headshot.jpg" alt="Nithin Chandran" height="200"></span>
           <br><br><br>
           <h1 class="mx-auto my-0 text-uppercase">Nithin Chandran</h1>
           <h2 class="text-white-50 mx-auto mt-2 mb-5">Mechanical engineer | lifelong learner | Tech enthusiast </h2>
